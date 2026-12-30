@@ -38,6 +38,8 @@ Launch, fight pirates and aliens, and collect the cargo they leave behind. Fly t
 sell your cargo, repair and upgrade your ship. Then pick one of 32 stars on the map and jump.
 The stars marked **DEADLY** are where the aliens wait.
 
+The [printable station map (PDF)](umbra-station-map.pdf) shows jump routes, world production and station risk.
+
 | | |
 |---|---|
 | ![Launch tunnel](screenshots/launch.png) Launch | ![Hyperspace](screenshots/hyperspace.png) Hyperspace |
