@@ -467,13 +467,13 @@ rank:   ld hl,rankAt            ; -> HL = our rating
         or a
         ld a,e
         jr z,.k
-        ld a,254
-.k:     ld c,0
+        ld a,255                ; counts above 255 also reach the top rating
+.k:     ld bc,RANK_STEPS*256    ; B = thresholds left, C = rating
 .l:     cp (hl)
         jr c,.f
         inc hl
         inc c
-        jr .l
+        djnz .l
 .f:     ld a,c
         ld hl,ranks
         jp word
